@@ -44,7 +44,7 @@ jobs:
               sudo apt-get install -y git
             fi
 
-            # Install Docker & Docker Compose plugin if missing
+            # Install Docker & Docker Compose if missing
             if ! command -v docker &> /dev/null; then
               echo "Installing Docker..."
               sudo apt-get update -y
@@ -67,10 +67,10 @@ jobs:
             # Enable BuildKit for Docker builds
             export DOCKER_BUILDKIT=1
 
-            # Stop old containers, rebuild, and restart
-            sudo docker compose down
-            sudo docker compose build
-            sudo docker compose up -d
+            # Stop old containers, rebuild, and restart using docker-compose
+            sudo docker-compose down
+            sudo docker-compose build
+            sudo docker-compose up -d
 
             # Show running containers
             echo "✅ Running containers:"
@@ -78,4 +78,4 @@ jobs:
 
             # Show last 50 log lines of all containers
             echo "📄 Last 50 log lines of containers:"
-            sudo docker compose logs --tail=50
+            sudo docker-compose logs --tail=50
