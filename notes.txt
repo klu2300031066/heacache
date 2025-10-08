@@ -1,2 +1,5 @@
-1)create a project with these 4 folders above 
-2)
+1)Create a project with these 4 folders above 
+
+2)Create git actions workflow in the project root directory
+
+3)Create git repository

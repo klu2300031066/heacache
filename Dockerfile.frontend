@@ -6,7 +6,7 @@
     RUN apk add --no-cache git
     
     # Clone your frontend repo
-    RUN git clone https://github.com/klu2300031066/docker-aws-frontend1.git .
+    RUN git clone https://github.com/klu2300031066/Verza-frontend.git .
     
     # Install deps and build
     RUN npm install
